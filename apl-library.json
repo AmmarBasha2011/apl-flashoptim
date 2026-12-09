@@ -1,20 +1,20 @@
 {
-  "name": "flashoptim",
-  "package": "flashoptim",
-  "version": "1.0.0",
-  "title": "مكتبة flashoptim — مكتبة flashoptim للغة APL للغة APL",
-  "description": "مكتبة flashoptim للغة APL. كلمات عربية للغة APL تلف حزمة flashoptim.",
-  "entry": "flashoptim_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "flashoptim"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "flashoptim"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-flashoptim"
+ "name": "flashoptim",
+ "package": "flashoptim",
+ "version": "1.0.0",
+ "title": "مكتبة flashoptim للغة APL",
+ "description": "مكتبة flashoptim للغة APL. كلمات عربية للغة APL تلف حزمة flashoptim.",
+ "entry": "flashoptim_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "flashoptim"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "flashoptim"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-flashoptim"
 }
