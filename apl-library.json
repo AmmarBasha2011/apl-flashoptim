@@ -3,7 +3,7 @@
  "package": "flashoptim",
  "version": "1.0.0",
  "title": "مكتبة flashoptim للغة APL",
- "description": "مكتبة flashoptim للغة APL. كلمات عربية للغة APL تلف حزمة flashoptim.",
+ "description": "محسّنات PyTorch موفّرة للذاكرة بأسماء عربية: تحرير التدرّجات وفكّ التكميم.",
  "entry": "flashoptim_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
